@@ -1,0 +1,86 @@
+[
+  {
+    "ts": "2026-02-12T07:03:43",
+    "event": "REQUEST_CREATED",
+    "request_id": "REQ-0001",
+    "student_id": "S001",
+    "details": {
+      "days_requested": 1
+    }
+  },
+  {
+    "ts": "2026-02-12T07:03:43",
+    "event": "REQUEST_UPDATED",
+    "request_id": "REQ-0001",
+    "student_id": "S001",
+    "details": {
+      "status": "APPROVED",
+      "decision": "APPROVE",
+      "notes": "Meets policy checks."
+    }
+  },
+  {
+    "ts": "2026-02-12T07:03:43",
+    "event": "EMAIL_SENT",
+    "student_id": "S001",
+    "details": {
+      "message": "Request REQ-0001 is APPROVED. Notes: Meets policy checks."
+    }
+  },
+  {
+    "ts": "2026-02-12T07:22:12",
+    "event": "REQUEST_CREATED",
+    "request_id": "REQ-0002",
+    "student_id": "S001",
+    "details": {
+      "days_requested": 1
+    }
+  },
+  {
+    "ts": "2026-02-12T07:22:12",
+    "event": "REQUEST_UPDATED",
+    "request_id": "REQ-0002",
+    "student_id": "S001",
+    "details": {
+      "status": "APPROVED",
+      "decision": "APPROVE",
+      "notes": "Meets policy checks."
+    }
+  },
+  {
+    "ts": "2026-02-12T07:22:12",
+    "event": "EMAIL_SENT",
+    "student_id": "S001",
+    "details": {
+      "message": "Request REQ-0002 is APPROVED. Notes: Meets policy checks."
+    }
+  },
+  {
+    "ts": "2026-02-12T12:38:09",
+    "event": "REQUEST_CREATED",
+    "request_id": "REQ-0003",
+    "student_id": "S001",
+    "details": {
+      "days_requested": 2
+    }
+  },
+  {
+    "ts": "2026-02-12T12:38:09",
+    "event": "REQUEST_UPDATED",
+    "request_id": "REQ-0003",
+    "student_id": "S001",
+    "details": {
+      "status": "APPROVED",
+      "decision": "APPROVE",
+      "notes": "Meets policy checks."
+    }
+  },
+  {
+    "ts": "2026-02-12T12:38:09",
+    "event": "EMAIL_SENT",
+    "student_id": "S001",
+    "details": {
+      "message": "Request REQ-0003 is APPROVED. Notes: Meets policy checks."
+    }
+  }
+]

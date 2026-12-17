@@ -1,0 +1,24 @@
+{
+  "S001": {
+    "name": "Arun",
+    "attendance": 82,
+    "leave_balance": 3,
+    "dept": "CSE",
+    "year": 2
+  },
+  "S002": {
+    "name": "Meena",
+    "attendance": 68,
+    "leave_balance": 5,
+    "dept": "ECE",
+    "year": 3
+  },
+  "S003": {
+    "name": "Ravi",
+    "attendance": 90,
+    "leave_balance": 0,
+    "dept": "IT",
+    "year": 4
+  }
+  
+}
